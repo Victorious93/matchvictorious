@@ -30,7 +30,7 @@ Import hub: user-requested exports (Tinder JSON/ZIP, generic ZIP/JSON/HTML) → 
 
 ## 4. Known gaps
 
-1. **[Certain] The fleet API cannot be reached by droidcommand-AI as built.** A signature permission is granted only to apps signed with the same key. MatchVictorious debug builds use the standard debug key (SHA-256 `65:61:ED:E9:…:D3:82:D7:CF`) and droidcommand-AI debug builds use `signing/droidcommand-debug.keystore` (SHA-256 `88:00:51:A6:…:11:A0:C8:4D`). Other fleet apps authorize by package plus pinned certificate instead. See ROADMAP V1.
+1. **[Certain] The app still carries fleet ties, but it is meant to be standalone** (owner, 2026-12-12): the `fleet/` API (`FleetApi`, `FleetReceiver`, the `OPEN_SCREEN` activity filter and the `FLEET_CONTROL` permission), the VictorLaunch theme client (`theme/`, `FleetThemeReceiver`), the README's fleet section and the manual's Fleet API section. [Certain] The fleet API was never reachable anyway: its signature permission needs the controller to share MatchVictorious's signing key, and droidcommand-AI's debug key differs. See ROADMAP V1.
 2. **[Certain] No device testing is claimed.**
 3. **[Certain] Latest GitHub release is `v0.1.0-debug`**, far behind the 0.11.0 source.
 4. **[Certain] Supabase migrations and functions have no CI checks** (no lint, no `supabase db` test run, no function type-check).
